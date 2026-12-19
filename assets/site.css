@@ -1,0 +1,96 @@
+@font-face {
+  font-family: "Alfa Slab One";
+  src: url("fonts/AlfaSlabOne-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+:root {
+  --ink: #1d2433;
+  --muted: #4a5368;
+  --bg: #f7f4ee;
+  --card: #ffffff;
+  --accent: #1f4e8c;
+  --accent-ink: #ffffff;
+  --rule: #ddd6c8;
+}
+
+* { box-sizing: border-box; }
+
+html { font-size: 100%; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--card); padding: .5rem 1rem; z-index: 10; }
+
+header.site, main, footer.site { max-width: 60rem; margin: 0 auto; padding: 0 1.25rem; }
+
+header.site { padding-top: 2.5rem; padding-bottom: 1rem; text-align: center; }
+header.site h1 {
+  font-family: "Alfa Slab One", Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(2.2rem, 6vw, 3.4rem);
+  margin: 0;
+  letter-spacing: .02em;
+}
+header.site p { margin: .25rem 0 0; color: var(--muted); font-size: 1.1rem; }
+
+nav.site { margin-top: 1rem; }
+nav.site a { margin: 0 .6rem; color: var(--accent); }
+
+h2 {
+  font-family: "Alfa Slab One", Georgia, serif;
+  font-weight: 400;
+  font-size: 1.6rem;
+  margin: 2.5rem 0 1rem;
+}
+
+section.book {
+  display: grid;
+  grid-template-columns: 12rem 1fr;
+  gap: 1.5rem;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+section.book img { width: 100%; height: auto; border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+section.book h3 { margin: 0 0 .25rem; font-size: 1.35rem; }
+section.book .series { margin: 0 0 .75rem; color: var(--muted); font-weight: 600; }
+section.book p { margin: 0 0 .8rem; }
+
+.buy { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
+.buy a {
+  display: inline-block;
+  padding: .55rem 1rem;
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+.buy a:hover, .buy a:focus { background: #163a69; }
+
+a { color: var(--accent); }
+a:focus-visible { outline: 3px solid #f2a900; outline-offset: 2px; }
+
+.contact { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 1.25rem; }
+.contact .email { font-size: 1.2rem; font-weight: 600; }
+
+.note { color: var(--muted); font-size: .95rem; }
+
+footer.site { padding-top: 2rem; padding-bottom: 2.5rem; color: var(--muted); font-size: .9rem; text-align: center; }
+
+@media (max-width: 40rem) {
+  section.book { grid-template-columns: 1fr; }
+  section.book img { max-width: 14rem; margin: 0 auto; display: block; }
+}
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
