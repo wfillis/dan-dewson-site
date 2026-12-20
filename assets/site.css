@@ -32,24 +32,28 @@ body {
 header.site, main, footer.site { max-width: 60rem; margin: 0 auto; padding: 0 1.25rem; }
 
 header.site { padding-top: 2.5rem; padding-bottom: 1rem; text-align: center; }
-header.site h1 {
+header.site .site-name {
   font-family: "Alfa Slab One", Georgia, serif;
   font-weight: 400;
   font-size: clamp(2.2rem, 6vw, 3.4rem);
+  line-height: 1.2;
   margin: 0;
   letter-spacing: .02em;
 }
+header.site .site-name a { color: var(--ink); text-decoration: none; }
 header.site p { margin: .25rem 0 0; color: var(--muted); font-size: 1.1rem; }
 
 nav.site { margin-top: 1rem; }
 nav.site a { margin: 0 .6rem; color: var(--accent); }
 
-h2 {
+h1, h2 {
   font-family: "Alfa Slab One", Georgia, serif;
   font-weight: 400;
   font-size: 1.6rem;
   margin: 2.5rem 0 1rem;
 }
+h1 { font-size: 1.9rem; }
+.lead { font-size: 1.1rem; margin-top: -.25rem; }
 
 section.book {
   display: grid;
@@ -62,7 +66,8 @@ section.book {
   margin-bottom: 1.5rem;
 }
 section.book img { width: 100%; height: auto; border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,.15); }
-section.book h3 { margin: 0 0 .25rem; font-size: 1.35rem; }
+section.book .book-title { margin: 0 0 .25rem; font-family: inherit; font-weight: 700; font-size: 1.4rem; }
+section.book .book-title a { color: var(--ink); }
 section.book .series { margin: 0 0 .75rem; color: var(--muted); font-weight: 600; }
 section.book p { margin: 0 0 .8rem; }
 
@@ -85,6 +90,28 @@ a:focus-visible { outline: 3px solid #f2a900; outline-offset: 2px; }
 .contact .email { font-size: 1.2rem; font-weight: 600; }
 
 .note { color: var(--muted); font-size: .95rem; }
+
+.signup { background: var(--card); border: 2px solid var(--accent); border-radius: 8px; padding: 1.25rem; margin: 2rem 0 1rem; }
+.signup .cta { margin: 1rem 0; }
+a.button {
+  display: inline-block;
+  padding: .65rem 1.2rem;
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 700;
+}
+a.button:hover, a.button:focus { background: #163a69; }
+
+ol.order li { margin-bottom: .35rem; }
+
+.crumbs { margin: 1rem 0; font-size: .95rem; color: var(--muted); }
+
+dl.details { display: grid; grid-template-columns: 9rem 1fr; gap: .35rem 1rem; background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 1rem 1.25rem; }
+dl.details dt { font-weight: 700; }
+dl.details dd { margin: 0; }
+@media (max-width: 40rem) { dl.details { grid-template-columns: 1fr; } dl.details dd { margin-bottom: .5rem; } }
 
 footer.site { padding-top: 2rem; padding-bottom: 2.5rem; color: var(--muted); font-size: .9rem; text-align: center; }
 
