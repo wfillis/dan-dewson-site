@@ -13,3 +13,6 @@ Official author website for Dan Dewson (Machine Nine series). Static HTML and CS
   (bio, contact). Owner of changes: Writing - Marketing and Research; Wayne approves before publishing.
 - Font: Alfa Slab One, SIL Open Font License (`assets/fonts/OFL-AlfaSlabOne.txt`).
 - Custom domain: dandewson.com (`CNAME`), HTTPS enforced.
+- Google Search Console: URL-prefix property https://dandewson.com/ owned by Wayne's personal Google account,
+  verified 2026-12-20 by `google0e7768ec0ee28876.html`. **Never delete that file**: the property unverifies.
+  Sitemap submitted. When a new page is added, add it to `sitemap.xml` and request indexing in Search Console.
