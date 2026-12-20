@@ -16,3 +16,5 @@ Official author website for Dan Dewson (Machine Nine series). Static HTML and CS
 - Google Search Console: URL-prefix property https://dandewson.com/ owned by Wayne's personal Google account,
   verified 2026-12-20 by `google0e7768ec0ee28876.html`. **Never delete that file**: the property unverifies.
   Sitemap submitted. When a new page is added, add it to `sitemap.xml` and request indexing in Search Console.
+- Bing Webmaster Tools: site imported from Search Console 2026-12-20 (Wayne's personal Google sign-in; Bing has
+  view-only Search Console access). Sitemap submitted: 0 errors, 4 URLs.
